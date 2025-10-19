@@ -1,0 +1,8 @@
+Adafruit_NeoMatrix matrix = Adafruit_NeoMatrix(
+  MATRIX_WIDTH, MATRIX_HEIGHT, LED_PIN,
+  NEO_MATRIX_TOP +      // 每列从上到下
+  NEO_MATRIX_LEFT +     // 列从左到右
+  NEO_MATRIX_COLUMNS +  // 列优先排列
+  NEO_MATRIX_PROGRESSIVE, // 无Zigzag（连续排列）
+  NEO_GRB + NEO_KHZ800
+);
